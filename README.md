@@ -45,7 +45,7 @@ Recomenda-se a continuidade da utilização das ferramentas implementadas e a bu
   - [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/)  
 
 - **Repositório do Responsável:**  
-  - [GitHub de Guilherme](https://github.com/guilhermehvsantos))  
+  - [GitHub de Guilherme](https://github.com/guilhermehvsantos)
 
 ---
 
